@@ -287,3 +287,4 @@ You can also get the raw expression for inspection or composition:
 ```csharp
 Expression<Func<Order, OrderDto>> expr = config.BuildProjection<Order, OrderDto>();
 ```
+
